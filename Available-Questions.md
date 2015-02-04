@@ -22,6 +22,9 @@
  - new_user_count
  - experienced_user_count
  - total_user_count
+ - experienced_contributors
+ - all_contributors_with_count
+ - all_contributors_with_geometry
 
-Bbox Questions:
+##Bbox Questions
  - bbox_geojson_geometry
