@@ -1,3 +1,10 @@
+##Available time spans for domain object queries
+ - _x_hour
+ - _x_day
+ - _x_month
+ - _x_year
+```:step``` is an available argument for these, just be sure the interval makes sense.  ```_x_hour(step: 72)``` may crash, use ```_x_day(step: 3)```
+
 ##Node Questions
  - total_nodes_edited
  - number_of_new_nodes
