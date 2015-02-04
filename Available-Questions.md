@@ -1,6 +1,6 @@
 Below is a list of questions which the framework currently accepts.
 
-####Available time spans for *Domain Object* queries
+####Available time spans for *Node, Way, Relation, Changeset* queries
  - _x_hour
  - _x_day
  - _x_month
@@ -15,6 +15,14 @@ Below is a list of questions which the framework currently accepts.
  - number_of_nodes_edited_by_experienced_mappers
  - mean_nodes_per_mapper
  - median_nodes_per_mapper
+
+###Way Questions
+ - ways_x_all.first[:objects].count
+ - way_added_count
+
+###Relation Questions
+ - relation_edit_count
+ - relation_added_count
 
 ###Changeset Questions:
  - total_changesets_created
@@ -34,6 +42,7 @@ Below is a list of questions which the framework currently accepts.
  - experienced_contributors
  - all_contributors_with_count
  - all_contributors_with_geometry
+ - top_contributors_by_changesets
 
 ###Bbox Questions
  - bbox_geojson_geometry
