@@ -1,4 +1,6 @@
-##Available time spans for domain object queries
+Below is a list of questions which the framework currently accepts.
+
+####Available time spans for *Domain Object* queries
  - _x_hour
  - _x_day
  - _x_month
@@ -6,7 +8,7 @@
 
 ```:step``` is an available argument for these, just be sure the interval makes sense.  ```_x_hour(step: 72)``` may crash, use ```_x_day(step: 3)```
 
-##Node Questions
+###Node Questions
  - total_nodes_edited
  - number_of_new_nodes
  - number_of_nodes_edited_by_new_mappers
@@ -15,7 +17,7 @@
  - median_nodes_per_mapper
  - nodes_x_day
 
-##Changeset Questions:
+###Changeset Questions:
  - total_changesets_created
  - mean_changesets_per_mapper
  - median_changesets_per_mapper
@@ -26,7 +28,7 @@
  - median_changeset_node_density
  - average_geographic_overlaps_per_changeset
 
-##User Questions
+###User Questions
  - new_user_count
  - experienced_user_count
  - total_user_count
@@ -34,5 +36,5 @@
  - all_contributors_with_count
  - all_contributors_with_geometry
 
-##Bbox Questions
+###Bbox Questions
  - bbox_geojson_geometry
