@@ -15,7 +15,6 @@ Below is a list of questions which the framework currently accepts.
  - number_of_nodes_edited_by_experienced_mappers
  - mean_nodes_per_mapper
  - median_nodes_per_mapper
- - nodes_x_day
 
 ###Changeset Questions:
  - total_changesets_created
