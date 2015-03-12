@@ -15,5 +15,6 @@ Processes Currently Running:
 - Mongo
 
 Processes that are helpful:
-[iRuby](https://github.com/nacyot/docker-ipythons/blob/master/iruby/README.md) is really neat 
+- [iRuby](https://github.com/nacyot/docker-ipythons/blob/master/iruby/README.md) is really neat, potentially a major security vulnerability, but helpful for processing and debugging
+    $ docker run -d -p 8888:8888 nacyot/iruby:2.1.2
 
