@@ -1,4 +1,4 @@
-The Virtual Machine is currently an EC2 Micro Instance which is running the software.
+``The Virtual Machine is currently an EC2 Micro Instance which is running the software.
 
 It is capable of reading, cutting, importing, etc.
 
