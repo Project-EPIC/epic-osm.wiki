@@ -1,0 +1,1 @@
+The framework is currently limited by scalability to large scale events, specifically in realtime.
