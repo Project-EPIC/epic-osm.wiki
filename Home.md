@@ -6,4 +6,4 @@ The framework is currently written in Ruby and runs atop a MongoDB document stor
 It was initially designed for batch processing: Configured by a set of analysis questions asked of an _analysis window_ which then results in JSON output for data exploration.
 
 #### Examples of the Framework in Use
- - [2015 Nepal Earthquake Tracking](osm.yetilabs.co/nepal) 
+ - [2015 Nepal Earthquake Tracking](http://osm.yetilabs.co/nepal) 
