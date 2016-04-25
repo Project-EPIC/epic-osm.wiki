@@ -8,7 +8,7 @@ _**Note:** The core modules reflect the domain language of OSM Data structures: 
  - _x_month
  - _x_year
 
-```:step``` is an available argument for these, just be sure the interval makes sense.  ```_x_hour(step: 72)``` may crash, use ```_x_day(step: 3)```
+```:step``` is an available argument for these, but do be careful:  ```_x_hour(step: 72)``` may crash, use ```_x_day(step: 3) instead```
 
 ### Node Questions
  - total_nodes_edited
