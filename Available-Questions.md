@@ -17,9 +17,10 @@ _**Note:** The core modules reflect the domain language of OSM Data structures: 
  - number_of_nodes_edited_by_experienced_mappers
  - mean_nodes_per_mapper
  - median_nodes_per_mapper
+ - nodes_grouped_by_mapper
 
 ### Way Questions
- - ways_x_all.first[:objects].count
+ - ways_x_all
  - way_added_count
 
 ### Relation Questions
