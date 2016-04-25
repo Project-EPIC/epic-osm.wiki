@@ -1,4 +1,6 @@
-Below is a list of questions which the framework currently accepts.
+A series of ruby modules defines which questions may be asked of the data. Below is a running list of the questions available in the core modules.
+
+_**Note:** The core modules reflect the domain language of OSM Data structures: Nodes, Ways, Relations, etc._
 
 ####Available time spans for *Node, Way, Relation, Changeset* queries
  - _x_hour
@@ -8,7 +10,7 @@ Below is a list of questions which the framework currently accepts.
 
 ```:step``` is an available argument for these, just be sure the interval makes sense.  ```_x_hour(step: 72)``` may crash, use ```_x_day(step: 3)```
 
-###Node Questions
+### Node Questions
  - total_nodes_edited
  - number_of_new_nodes
  - number_of_nodes_edited_by_new_mappers
@@ -16,15 +18,15 @@ Below is a list of questions which the framework currently accepts.
  - mean_nodes_per_mapper
  - median_nodes_per_mapper
 
-###Way Questions
+### Way Questions
  - ways_x_all.first[:objects].count
  - way_added_count
 
-###Relation Questions
+### Relation Questions
  - relation_edit_count
  - relation_added_count
 
-###Changeset Questions:
+### Changeset Questions:
  - total_changesets_created
  - mean_changesets_per_mapper
  - median_changesets_per_mapper
@@ -35,7 +37,7 @@ Below is a list of questions which the framework currently accepts.
  - median_changeset_node_density
  - average_geographic_overlaps_per_changeset
 
-###User Questions
+### User Questions
  - new_user_count
  - experienced_user_count
  - total_user_count
@@ -44,5 +46,5 @@ Below is a list of questions which the framework currently accepts.
  - all_contributors_with_geometry
  - top_contributors_by_changesets
 
-###Bbox Questions
+### Bbox Questions
  - bbox_geojson_geometry
