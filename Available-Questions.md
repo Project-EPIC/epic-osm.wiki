@@ -20,8 +20,10 @@ _**Note:** The core modules reflect the domain language of OSM Data structures: 
  - nodes_grouped_by_mapper
 
 ### Way Questions
- - ways_x_all
  - way_added_count
+ - new_ways_per_day
+ - number_of_ways_edited
+ - number_of_buildings_edited
 
 ### Relation Questions
  - relation_edit_count
