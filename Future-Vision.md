@@ -11,5 +11,8 @@ Potential Solutions:
 
 ###Motivating Questions
 
-1. What defines an active contributor?
-2. 
+1. What defines an _active_ contributor?
+ - Answering this question requires examining and classifying the entire userbase of OSM both qualitatively and quantitively to compare perceived editing patterns with the digital record.
+
+
+1. Are there differences in the contribution signatures between 
