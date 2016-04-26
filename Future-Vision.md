@@ -1,8 +1,10 @@
-The framework is currently limited by scalability to large scale events, specifically in realtime.
+OSM Data Science Platform
+=========================
 
-Potential Solutions:
+A complete OSM Data Science platform is a suite of tools that work together with a database, a scripting language, and some type of visual interface/editor that can open the world of OSM data analysis to include those without comprehensive knowledge of unix scripts and unlimited computational power.
 
-## OSM Data Science Platform
+More importantly, it could define standards for OSM research and how the data is approached.
+
 
 #### 3 Parts
 1. Realtime Module
