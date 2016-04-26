@@ -5,6 +5,8 @@ A complete OSM Data Science platform is a suite of tools that work together with
 
 More importantly, it could define standards for OSM research and how the data is approached.
 
+Proof of Concept: [Epic-OSM in a Juptyer notebook (iPython and iRuby)](https://gist.github.com/jenningsanderson/1727ead2523c01861843af08af8cbd5b)
+
 
 #### 3 Parts
 1. Realtime Module
